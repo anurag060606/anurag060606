@@ -1,9 +1,10 @@
 # yo
 
-im a student at National Intitute of Technology Jal majoring in electronics engineering
-i work on rtl design and fpga deployment for ai accelerators and ultra low latency systems
-along with that i also work on model compression methods
+im a student at National Intitute of Technology Jal majoring in electronics engineering  
+i work on rtl design and fpga deployment for ai accelerators and ultra low latency systems  
+along with that i also work on model compression methods  
 
+    
 reach me at anuragofficial059@gmail.com or linkedin
 
 <!--
