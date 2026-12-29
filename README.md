@@ -1,4 +1,4 @@
-## Hi there 👋
+## yo
 
 <!--
 **anurag060606/anurag060606** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
